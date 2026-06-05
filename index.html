@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voyageur — Luxury Travel</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav id="navbar">
+  <a href="#" class="logo">Voyage<span>ur</span></a>
+  <ul class="nav-links">
+    <li><a href="#destinations">Destinations</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#testimonials">Stories</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Plan Your Trip</a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="#destinations" onclick="closeMobile()">Destinations</a>
+  <a href="#packages" onclick="closeMobile()">Packages</a>
+  <a href="#testimonials" onclick="closeMobile()">Stories</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero" id="hero">
+  <div class="hero-parallax" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Curated Luxury Travel Experiences</p>
+    <h1>Discover the<br><em>World's Hidden</em><br>Wonders</h1>
+    <p class="hero-sub">Bespoke journeys crafted for the discerning traveller. Where every detail is a masterpiece.</p>
+    <div class="hero-btns">
+      <a href="#destinations" class="btn-primary">Explore Destinations</a>
+      <a href="#packages" class="btn-ghost">View Packages</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ── STATS ── -->
+<div class="stats-bar">
+  <div class="stat"><span class="stat-num">120+</span><span class="stat-label">Destinations</span></div>
+  <div class="stat"><span class="stat-num">18K</span><span class="stat-label">Happy Travellers</span></div>
+  <div class="stat"><span class="stat-num">14</span><span class="stat-label">Years of Excellence</span></div>
+  <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Satisfaction Rate</span></div>
+</div>
+
+<!-- ── DESTINATIONS ── -->
+<section id="destinations">
+  <div class="dest-header">
+    <div>
+      <p class="section-label">Explore the Globe</p>
+      <h2 class="section-title">Coveted <em>Destinations</em></h2>
+      <div class="divider"></div>
+      <p class="section-desc">From sun-drenched Mediterranean coasts to ancient Asian temples, our curated destinations promise transformative experiences.</p>
+    </div>
+    <a href="#packages" class="btn-primary" style="white-space:nowrap">All Destinations →</a>
+  </div>
+  <div class="dest-grid">
+    <div class="dest-card">
+      <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80" alt="Santorini">
+      <div class="dest-overlay">
+        <span class="dest-tag">Greece</span>
+        <span class="dest-name">Santorini</span>
+        <span class="dest-country">Cycladic Islands</span>
+      </div>
+      <div class="dest-arrow">↗</div>
+    </div>
+    <div class="dest-card">
+      <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80" alt="Bali">
+      <div class="dest-overlay">
+        <span class="dest-tag">Indonesia</span>
+        <span class="dest-name">Bali</span>
+        <span class="dest-country">Island of the Gods</span>
+      </div>
+      <div class="dest-arrow">↗</div>
+    </div>
+    <div class="dest-card">
+      <img src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=800&q=80" alt="Marrakech">
+      <div class="dest-overlay">
+        <span class="dest-tag">Morocco</span>
+        <span class="dest-name">Marrakech</span>
+        <span class="dest-country">Imperial City</span>
+      </div>
+      <div class="dest-arrow">↗</div>
+    </div>
+    <div class="dest-card">
+      <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80" alt="Kyoto">
+      <div class="dest-overlay">
+        <span class="dest-tag">Japan</span>
+        <span class="dest-name">Kyoto</span>
+        <span class="dest-country">City of Temples</span>
+      </div>
+      <div class="dest-arrow">↗</div>
+    </div>
+    <div class="dest-card">
+      <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=80" alt="Amalfi">
+      <div class="dest-overlay">
+        <span class="dest-tag">Italy</span>
+        <span class="dest-name">Amalfi Coast</span>
+        <span class="dest-country">Southern Italy</span>
+      </div>
+      <div class="dest-arrow">↗</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PACKAGES ── -->
+<section id="packages">
+  <div style="text-align:center; max-width:580px; margin:0 auto 3.5rem;">
+    <p class="section-label">Tailored Experiences</p>
+    <h2 class="section-title">Our Signature <em>Packages</em></h2>
+    <div class="divider" style="margin-inline:auto;"></div>
+    <p class="section-desc" style="margin:0 auto;">Hand-crafted itineraries with every detail arranged, so you simply arrive and be enchanted.</p>
+  </div>
+  <div class="pkg-grid">
+    <!-- Card 1 -->
+    <div class="pkg-card">
+      <img class="pkg-img" src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=700&q=80" alt="Mediterranean">
+      <div class="pkg-body">
+        <p class="pkg-duration">10 Days · 9 Nights</p>
+        <h3 class="pkg-title">Mediterranean Dream</h3>
+        <p class="pkg-desc">Sail through azure waters, dine on terraces above the sea, and lose yourself in ancient whitewashed villages.</p>
+        <ul class="pkg-features">
+          <li>5-star boutique hotels</li>
+          <li>Private yacht charter</li>
+          <li>Michelin-star dining</li>
+          <li>Personal concierge</li>
+        </ul>
+        <div class="pkg-footer">
+          <div class="pkg-price">$4,200 <span>/person</span></div>
+          <a href="#contact" class="btn-book">Book Now</a>
+        </div>
+      </div>
+    </div>
+    <!-- Card 2 – Featured -->
+    <div class="pkg-card featured">
+      <div class="pkg-badge">Most Popular</div>
+      <img class="pkg-img" src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=700&q=80" alt="Bali">
+      <div class="pkg-body">
+        <p class="pkg-duration">14 Days · 13 Nights</p>
+        <h3 class="pkg-title">Bali Spiritual Odyssey</h3>
+        <p class="pkg-desc">Rice terraces, ancient temples, and volcano summits — a journey that awakens the soul and calms the mind.</p>
+        <ul class="pkg-features">
+          <li>Private villa with pool</li>
+          <li>Guided temple rituals</li>
+          <li>Sunrise trek Gunung Agung</li>
+          <li>Traditional spa therapies</li>
+        </ul>
+        <div class="pkg-footer">
+          <div class="pkg-price">$5,800 <span>/person</span></div>
+          <a href="#contact" class="btn-book">Book Now</a>
+        </div>
+      </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="pkg-card">
+      <img class="pkg-img" src="https://images.unsplash.com/photo-1519430044529-9a9a57177865?w=700&q=80" alt="Japan">
+      <div class="pkg-body">
+        <p class="pkg-duration">12 Days · 11 Nights</p>
+        <h3 class="pkg-title">Japan: Tradition & Tokyo</h3>
+        <p class="pkg-desc">From neon-lit Shinjuku to the serene bamboo groves of Arashiyama — Japan's eternal contrasts, perfected.</p>
+        <ul class="pkg-features">
+          <li>Ryokan + City Hotel mix</li>
+          <li>Bullet train passes</li>
+          <li>Tea ceremony & calligraphy</li>
+          <li>Private samurai lesson</li>
+        </ul>
+        <div class="pkg-footer">
+          <div class="pkg-price">$6,400 <span>/person</span></div>
+          <a href="#contact" class="btn-book">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PARALLAX BANNER ── -->
+<div class="parallax-banner">
+  <div class="banner-bg" id="bannerBg"></div>
+  <div class="banner-overlay"></div>
+  <div class="banner-content">
+    <h2>Every Journey Begins<br>With a Single Step</h2>
+    <p>Let us guide yours — from the very first dream to the last sunset.</p>
+    <a href="#contact" class="btn-primary">Start Planning</a>
+  </div>
+</div>
+
+<!-- ── TESTIMONIALS ── -->
+<section id="testimonials">
+  <div style="text-align:center; max-width:580px; margin:0 auto 3.5rem;">
+    <p class="section-label">Traveller Stories</p>
+    <h2 class="section-title">Words from Our <em>Wanderers</em></h2>
+    <div class="divider" style="margin-inline:auto;"></div>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">Voyageur turned our anniversary trip into the most magical experience of our lives. Every detail was perfection — we still talk about it every single day.</p>
+      <div class="testi-stars">
+        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+      </div>
+      <div class="testi-author">
+        <img class="testi-avatar" src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sophia">
+        <div>
+          <p class="testi-name">Sophia & James R.</p>
+          <p class="testi-trip">Santorini · 14 Days</p>
+        </div>
+      </div>
+      <div class="testi-accent"></div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">The Bali package was beyond anything I imagined. The private villa, the sunrise hike, the people they connected us with — utterly extraordinary.</p>
+      <div class="testi-stars">
+        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+      </div>
+      <div class="testi-author">
+        <img class="testi-avatar" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Marcus">
+        <div>
+          <p class="testi-name">Marcus T.</p>
+          <p class="testi-trip">Bali Odyssey · 14 Days</p>
+        </div>
+      </div>
+      <div class="testi-accent"></div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">Japan was a dream I'd had for twenty years. Voyageur made it real, intimate, and profoundly moving. The ryokan nights under the stars were unforgettable.</p>
+      <div class="testi-stars">
+        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+      </div>
+      <div class="testi-author">
+        <img class="testi-avatar" src="https://randomuser.me/api/portraits/women/68.jpg" alt="Alina">
+        <div>
+          <p class="testi-name">Alina K.</p>
+          <p class="testi-trip">Japan Tradition · 12 Days</p>
+        </div>
+      </div>
+      <div class="testi-accent"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="contact-left">
+      <p class="section-label" style="color:var(--gold);">Get In Touch</p>
+      <h2 class="section-title" style="color:var(--white);">Begin Your <em style="color:var(--gold-light);">Journey</em> Today</h2>
+      <div class="divider"></div>
+      <p class="section-desc">Our travel specialists are ready to craft a journey as unique as you are. Share your dream, we'll make it a reality.</p>
+      <div class="contact-info">
+        <div class="info-item">
+          <span class="info-icon">✦</span>
+          <div class="info-text"><strong>Location</strong>14 Croisette Boulevard, Cannes, France 06400</div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon">✉</span>
+          <div class="info-text"><strong>Email</strong>hello@voyageur.travel</div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon">☎</span>
+          <div class="info-text"><strong>Phone</strong>+33 4 93 00 00 14</div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon">◷</span>
+          <div class="info-text"><strong>Hours</strong>Monday – Saturday, 9am – 7pm CET</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="e.g. Amelia" required>
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="e.g. Watson" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="+1 000 000 0000">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Destination of Interest</label>
+          <select>
+            <option value="">Select a destination</option>
+            <option>Santorini, Greece</option>
+            <option>Bali, Indonesia</option>
+            <option>Kyoto, Japan</option>
+            <option>Marrakech, Morocco</option>
+            <option>Amalfi Coast, Italy</option>
+            <option>Custom Destination</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Departure Date</label>
+            <input type="date">
+          </div>
+          <div class="form-group">
+            <label>No. of Travellers</label>
+            <select>
+              <option>1 Person</option>
+              <option>2 People</option>
+              <option>3–5 People</option>
+              <option>6+ People</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Your Dream Trip</label>
+          <textarea placeholder="Tell us about the experience you're envisioning…"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send Enquiry →</button>
+        <div class="form-success" id="formSuccess">
+          ✦ Thank you! A travel specialist will be in touch within 24 hours.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#" class="logo">Voyage<span>ur</span></a>
+      <p>Crafting extraordinary journeys for the curious traveller since 2010. Every itinerary is a love letter to the world.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#testimonials">Traveller Stories</a></li>
+        <li><a href="#">About Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#">Travel Insurance</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Voyageur Luxury Travel. All rights reserved.</p>
+    <div class="social-links">
+      <a href="#">in</a>
+      <a href="#">ig</a>
+      <a href="#">tw</a>
+      <a href="#">fb</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
